@@ -4,15 +4,17 @@
 
 为风格化角色的面部法线生成平滑的外缘过渡。默认的**动态修改器过渡**保留骨架之后的 Normal Edit（法线编辑），在转头和表情变化时实时计算；面部中心完整保留修改器的效果，下颌和脸片根部逐渐回到原法线。插件不移动顶点。
 
-**版本：1.2.3** · **许可证：GPL-3.0-or-later** · **最低 Blender：5.2**
+**版本：1.2.4** · **许可证：GPL-3.0-or-later** · **最低 Blender：5.2**
 
 **作者：BlankWX**
 
-目前实际验证环境为 **Blender 5.2.2 LTS**；其他版本尚未验证。当前界面为中文。
+AI 开发协助：OpenAI Codex
+
+v1.2.4 已在 **Blender 5.3.0** 通过集成测试，v1.2.3 的验证环境为 **Blender 5.2.2 LTS**。当前界面为中文。
 
 ## 安装
 
-1. 使用 `face_normal_flatten-1.2.3.zip` 安装包；也可以从源码自行构建。
+1. 使用 `face_normal_flatten-1.2.4.zip` 安装包；也可以从源码自行构建。
 2. 在 Blender 的 **偏好设置 → 插件 → 从磁盘安装** 中选择该 ZIP，启用 **Face Normal Flatten / 脸部法线平面化**。
 3. 在物体模式选中脸部网格，按 **N** 打开 3D 视图侧栏，进入 **脸部法线**。
 4. 选择 **动态修改器过渡**，点击 **创建 / 更新动态过渡**。过渡参数调整后再次点击该按钮；修改器的偏移、混合参数即时生效。
@@ -105,15 +107,15 @@ python tools/package_addon.py
 
 输出位于 `dist/`：
 
-- `face_normal_flatten-1.2.3.zip`：安装到 Blender 的插件包。
-- `face_normal_flatten-1.2.3-source.zip`：含文档、测试和 CI 的公开源码包。
+- `face_normal_flatten-1.2.4.zip`：安装到 Blender 的插件包。
+- `face_normal_flatten-1.2.4-source.zip`：含文档、测试和 CI 的公开源码包。
 - `SHA256SUMS`、`release-manifest.json`：校验与文件清单。
 
 打包器使用明确的公开文件清单，并检查个人电脑路径与本地连接地址。角色数据、截图、旧调试脚本和生成报告不在清单内。
 
 CI 运行纯 Python 和打包检查并上传构建产物，**不运行 Blender 集成测试**。本地开发已检查真实示例的表情、转头、恢复与保存重开；相关角色文件与截图不随仓库分发。
 
-更多说明：[v1.2.3 发布说明与升级步骤](docs/releases/v1.2.3.md) · [算法](docs/algorithm.md) · [测试](docs/testing.md) · [GitHub 发布准备](docs/publishing.md) · [贡献指南](CONTRIBUTING.md) · [版本记录](CHANGELOG.md)
+更多说明：[v1.2.4 发布说明与升级步骤](docs/releases/v1.2.4.md) · [算法](docs/algorithm.md) · [测试](docs/testing.md) · [GitHub 发布准备](docs/publishing.md) · [贡献指南](CONTRIBUTING.md) · [版本记录](CHANGELOG.md)
 
 ## 许可证
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4
+
+- Credit OpenAI Codex for AI development assistance in the add-on information and both READMEs. BlankWX remains the author.
+
 ## 1.2.3
 
 - Add an undoable panel button to reset base normals across selected meshes or reset selected normal vectors in Edit Mode.

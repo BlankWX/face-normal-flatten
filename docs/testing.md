@@ -1,6 +1,10 @@
 # Testing
 
-The tested Blender build is **5.2.2 LTS**. The add-on declares Blender **5.2** as its minimum version; this is not a claim that all later Blender versions have been validated.
+Tested Blender builds include **5.2.2 LTS** and **5.3.0**. The add-on declares Blender **5.2** as its minimum version; this is not a claim that all later Blender versions have been validated.
+
+## v1.2.4 validation record
+
+All 41 Python tests and all 24 Blender 5.3.0 integration cases passed on 2026-11-29 (14 general, static and reset cases and 10 dynamic modifier cases).
 
 ## v1.2.3 validation record
 

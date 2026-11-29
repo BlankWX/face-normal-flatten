@@ -4,13 +4,15 @@
 
 A Blender add-on that blends facial shading back to original normals at the outer edge. The default **dynamic modifier transition** keeps a native Normal Edit after the armature, so it reevaluates with head poses and expressions. The center retains the modifier's full effect. A legacy static mode is also available. Mesh geometry is unchanged.
 
-Version **1.2.3** · **GPL-3.0-or-later** · Requires **Blender 5.2+**. Tested locally with **Blender 5.2.2 LTS**; other versions have not been verified. The current interface is in Chinese.
+Version **1.2.4** · **GPL-3.0-or-later** · Requires **Blender 5.2+**. Integration tests passed on **Blender 5.3.0** for v1.2.4 and **Blender 5.2.2 LTS** for v1.2.3. The current interface is in Chinese.
 
 **Author: BlankWX**
 
+AI development assistance: OpenAI Codex
+
 ## Install and use
 
-1. Install `face_normal_flatten-1.2.3.zip` through Blender Preferences → Add-ons → Install from Disk, then enable **Face Normal Flatten / 脸部法线平面化**.
+1. Install `face_normal_flatten-1.2.4.zip` through Blender Preferences → Add-ons → Install from Disk, then enable **Face Normal Flatten / 脸部法线平面化**.
 2. Select a face mesh in **Object Mode**.
 3. Open the 3D Viewport sidebar with **N**, select **脸部法线**, select **动态修改器过渡**, and click **创建 / 更新动态过渡** (Create / Update Dynamic Transition).
 4. After changing transition controls, click Create / Update Dynamic Transition again. Native modifier offset and mixing controls take effect immediately. Save the `.blend` to keep the result and original-normal backup.
@@ -70,9 +72,9 @@ python tools/test_blender.py --blender /path/to/blender
 python tools/package_addon.py
 ```
 
-The packager writes the installable add-on to `dist/face_normal_flatten-1.2.3.zip` and the public source archive to `dist/face_normal_flatten-1.2.3-source.zip`, together with checksums and a public-file manifest. It uses an explicit file list and rejects machine-specific paths/local endpoints. Install the add-on archive in Blender.
+The packager writes the installable add-on to `dist/face_normal_flatten-1.2.4.zip` and the public source archive to `dist/face_normal_flatten-1.2.4-source.zip`, together with checksums and a public-file manifest. It uses an explicit file list and rejects machine-specific paths/local endpoints. Install the add-on archive in Blender.
 
-See [v1.2.3 release notes and upgrade steps](docs/releases/v1.2.3.md), [algorithm details](docs/algorithm.md), [testing](docs/testing.md), [publishing preparation (Chinese)](docs/publishing.md), [contributing](CONTRIBUTING.md), and the [changelog](CHANGELOG.md).
+See [v1.2.4 release notes and upgrade steps](docs/releases/v1.2.4.md), [algorithm details](docs/algorithm.md), [testing](docs/testing.md), [publishing preparation (Chinese)](docs/publishing.md), [contributing](CONTRIBUTING.md), and the [changelog](CHANGELOG.md).
 
 ## License and assets
 
