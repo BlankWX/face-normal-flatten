@@ -36,3 +36,13 @@ python tools/package_addon.py
 确认标签指向本次提交，再发布 Release。发布后下载两个 ZIP，对照 `SHA256SUMS` 核对，并确认安装包具有 `face_normal_flatten/__init__.py` 结构。
 
 现有 CI 只测试并生成工作流附件，不会自动创建标签或 GitHub Release。本地整理完成不代表已经推送或发布。
+
+## Codex 共同作者
+
+Codex 参与的开发、文档和发布提交保留实际主作者，在提交说明末尾空一行，单独添加一次以下署名。使用 squash 合并时，将署名保留在最终进入默认分支的提交中。
+
+```text
+Co-authored-by: Codex <codex@openai.com>
+```
+
+推送前运行 `git log -1 --format=%B | git interpret-trailers --parse` 核对署名。推送后打开默认分支上的提交，确认 GitHub 将共同作者链接到 `@codex`，再单独核对仓库首页 Contributors 的显示状态。
