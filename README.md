@@ -10,13 +10,11 @@ v1.2.4 已在 **Blender 5.3.0** 通过集成测试，v1.2.3 的验证环境为 *
 
 ## 安装
 
-1. 从 [GitHub Releases](https://github.com/BlankWX/face-normal-flatten/releases) 下载 `face_normal_flatten-1.2.4.zip`。
+1. 从 [GitHub Releases](https://github.com/BlankWX/face-normal-flatten/releases) 下载 **Source code (zip)** 并解压。将里面的 `face_normal_flatten` 文件夹压缩成 ZIP，确认包内路径为 `face_normal_flatten/__init__.py`。
 2. 在 Blender 的 **偏好设置 → 插件 → 从磁盘安装** 中选择该 ZIP，启用 **Face Normal Flatten / 脸部法线平面化**。
 3. 在物体模式选中脸部网格，按 **N** 打开 3D 视图侧栏，进入 **脸部法线**。
 4. 选择 **动态修改器过渡**，点击 **创建 / 更新动态过渡**。过渡参数调整后再次点击该按钮；修改器的偏移、混合参数即时生效。
 5. 保存 `.blend` 即可保留原法线备份、过渡权重和实时修改器。播放动画不依赖插件持续运行。
-
-安装时使用插件 ZIP。带 `-source` 后缀的 ZIP 是完整仓库源码包。
 
 ## 模型准备
 

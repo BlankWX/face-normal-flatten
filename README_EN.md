@@ -8,7 +8,7 @@ Version **1.2.4** · **GPL-3.0-or-later** · Requires **Blender 5.2+**. Integrat
 
 ## Install and use
 
-1. Download the add-on ZIP from [GitHub Releases](https://github.com/BlankWX/face-normal-flatten/releases). Install `face_normal_flatten-1.2.4.zip` through Blender Preferences → Add-ons → Install from Disk, then enable **Face Normal Flatten / 脸部法线平面化**.
+1. Download **Source code (zip)** from [GitHub Releases](https://github.com/BlankWX/face-normal-flatten/releases) and extract it. Zip the enclosed `face_normal_flatten` folder so the archive contains `face_normal_flatten/__init__.py`. Install this new ZIP through Blender Preferences → Add-ons → Install from Disk, then enable **Face Normal Flatten / 脸部法线平面化**.
 2. Select a face mesh in **Object Mode**.
 3. Open the 3D Viewport sidebar with **N**, select **脸部法线**, select **动态修改器过渡**, and click **创建 / 更新动态过渡** (Create / Update Dynamic Transition).
 4. After changing transition controls, click Create / Update Dynamic Transition again. Native modifier offset and mixing controls take effect immediately. Save the `.blend` to keep the result and original-normal backup.
