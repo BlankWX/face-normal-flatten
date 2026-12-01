@@ -4,7 +4,7 @@
 
 A Blender add-on that blends facial shading back to original normals at the outer edge. The default **dynamic modifier transition** keeps a native Normal Edit after the armature, so it reevaluates with head poses and expressions. The center retains the modifier's full effect. A legacy static mode is also available. Mesh geometry is unchanged.
 
-Version **1.2.4** · **GPL-3.0-or-later** · Requires **Blender 5.2+**. Integration tests passed on **Blender 5.3.0** for v1.2.4 and **Blender 5.2.2 LTS** for v1.2.3. The current interface is in Chinese.
+Version **1.2.3** · **GPL-3.0-or-later** · Requires **Blender 5.2+**. Integration tests passed on **Blender 5.2.2 LTS**. The current interface is in Chinese.
 
 ## Install and use
 
