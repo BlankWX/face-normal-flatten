@@ -1,4 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
+# Blender custom-normal format reference: mesh_normals.cc (GPL-2.0-or-later).
+# 2001-2002 NaN Holding BV. All rights reserved.
+# https://github.com/blender/blender/blob/e240930f046045145f0e03ba237caa7192ccf449/source/blender/blenkernel/intern/mesh_normals.cc
 """Precise, deformation-aware Blender custom-normal storage.
 
 Blender's normal-to-short encoder snaps a narrow azimuth wedge to zero.  This

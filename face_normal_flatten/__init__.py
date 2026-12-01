@@ -2,7 +2,7 @@
 """Blender add-on: planar facial shading with a preserved root transition."""
 bl_info = {
     "name": "Face Normal Flatten / 脸部法线平面化",
-    "author": "BlankWX（AI 开发协助：OpenAI Codex）",
+    "author": "BlankWX",
     "version": (1, 2, 4),
     "blender": (5, 2, 0),
     "location": "View3D > Sidebar > 脸部法线",

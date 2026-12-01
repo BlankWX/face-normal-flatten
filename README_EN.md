@@ -6,13 +6,9 @@ A Blender add-on that blends facial shading back to original normals at the oute
 
 Version **1.2.4** · **GPL-3.0-or-later** · Requires **Blender 5.2+**. Integration tests passed on **Blender 5.3.0** for v1.2.4 and **Blender 5.2.2 LTS** for v1.2.3. The current interface is in Chinese.
 
-**Author: BlankWX**
-
-AI development assistance: OpenAI Codex
-
 ## Install and use
 
-1. Install `face_normal_flatten-1.2.4.zip` through Blender Preferences → Add-ons → Install from Disk, then enable **Face Normal Flatten / 脸部法线平面化**.
+1. Download the add-on ZIP from [GitHub Releases](https://github.com/BlankWX/face-normal-flatten/releases). Install `face_normal_flatten-1.2.4.zip` through Blender Preferences → Add-ons → Install from Disk, then enable **Face Normal Flatten / 脸部法线平面化**.
 2. Select a face mesh in **Object Mode**.
 3. Open the 3D Viewport sidebar with **N**, select **脸部法线**, select **动态修改器过渡**, and click **创建 / 更新动态过渡** (Create / Update Dynamic Transition).
 4. After changing transition controls, click Create / Update Dynamic Transition again. Native modifier offset and mixing controls take effect immediately. Save the `.blend` to keep the result and original-normal backup.
@@ -64,18 +60,4 @@ Non-manifold or ambiguous geometry, shared mesh data, topology changes after bac
 
 Sparse topology affects distances measured along mesh edges. Existing geometry seams, material differences, textures, and normal maps can still affect visible shading. Synthetic test coverage does not guarantee the result on every real face.
 
-## Development
-
-```sh
-python -m unittest discover -s tests -v
-python tools/test_blender.py --blender /path/to/blender
-python tools/package_addon.py
-```
-
-The packager writes the installable add-on to `dist/face_normal_flatten-1.2.4.zip` and the public source archive to `dist/face_normal_flatten-1.2.4-source.zip`, together with checksums and a public-file manifest. It uses an explicit file list and rejects machine-specific paths/local endpoints. Install the add-on archive in Blender.
-
-See [v1.2.4 release notes and upgrade steps](docs/releases/v1.2.4.md), [algorithm details](docs/algorithm.md), [testing](docs/testing.md), [publishing preparation (Chinese)](docs/publishing.md), [contributing](CONTRIBUTING.md), and the [changelog](CHANGELOG.md).
-
-## License and assets
-
-The add-on and repository code are licensed under [GNU GPL version 3 or later](LICENSE), identified as `GPL-3.0-or-later`. The development character project, screenshots, and private validation captures are excluded from the public source and distributions.
+[GPL-3.0-or-later](LICENSE)
